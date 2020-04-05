@@ -1,1 +1,1 @@
-Welcome to the lb4 wiki!
+[Game](https://github.com/Vailon09/lb3/wiki/Game)
